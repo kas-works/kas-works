@@ -34,8 +34,7 @@
 
 | Project / Проект | Stack / Стек | Description / Описание |
 | :--- | :--- | :--- |
-| **[Project Name 1](#)** | `Python` | Short description of your finished tool / *Краткое описание готовой программы* |
-| **[Project Name 2](#)** | `Next.js` `TS` | Short description of your web app / *Краткое описание веб-приложения* |
+| **[tg-video-downloader](https://github.com/kas-works/tg-video-downloader)** | `Python` | A user-friendly desktop application for downloading posts, photos, and videos from Telegram channels (both public and private) and groups. / *Удобное десктопное приложение для скачивания постов, фото и видео из Telegram-каналов (открытых и закрытых) и групп.* |
 
 ---
 
